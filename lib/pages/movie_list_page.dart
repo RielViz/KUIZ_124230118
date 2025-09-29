@@ -6,9 +6,11 @@ import 'login_page.dart';
 class MovieListPage extends StatelessWidget {
   final String username;
   const MovieListPage({super.key, required this.username});
-
+  
 
   @override
+    
+
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
@@ -118,7 +120,7 @@ Widget _moviemodel(BuildContext context, int index) {
                 ),
                 SizedBox(height: 4),
                 Text(
-                  movieList[index].year as String,
+                  '${movieList[index].year}',
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.bold,
@@ -136,7 +138,7 @@ Widget _moviemodel(BuildContext context, int index) {
                 ),
                 SizedBox(height: 4),
                 Text(
-                  movieList[index].rating as String,
+                  '${movieList[index].rating}',
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.bold,
@@ -151,3 +153,4 @@ Widget _moviemodel(BuildContext context, int index) {
     ),
   );
 }
+

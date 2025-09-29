@@ -49,7 +49,7 @@ class DetailPage extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             Text(
-              'Price: ${movie.genre}',
+              'Genre: ${movie.genre}',
               style: const TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
@@ -58,12 +58,12 @@ class DetailPage extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             Text(
-              'Review: ${movie.rating}  reviews)',
+              'Rating: ${movie.rating} ',
               style: const TextStyle(fontSize: 16, color: Colors.white),
             ),
             const SizedBox(height: 16),
             const Text(
-              'About:',
+              'Synopsis:',
               style: TextStyle(
                 fontSize: 18,
                 color: Colors.white,
