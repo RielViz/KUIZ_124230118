@@ -28,7 +28,7 @@ class DetailPage extends StatelessWidget {
               width: double.infinity,
               decoration: BoxDecoration(
                 image: DecorationImage(
-                  image: NetworkImage(movie.imgUrl[0]),
+                  image: NetworkImage(movie.imgUrl),
                   fit: BoxFit.contain,
                 ),
               ),

@@ -6,11 +6,8 @@ import 'login_page.dart';
 class MovieListPage extends StatelessWidget {
   final String username;
   const MovieListPage({super.key, required this.username});
-  
 
   @override
-    
-
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
@@ -39,11 +36,11 @@ class MovieListPage extends StatelessWidget {
                 padding: const EdgeInsets.all(8),
                 child: GridView.builder(
                   gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                    crossAxisCount: 2,
+                    crossAxisCount: 4,
                     crossAxisSpacing: 8,
                     mainAxisSpacing: 8,
-                    childAspectRatio: 0.7,
-                    mainAxisExtent: 250,
+                    childAspectRatio: 0.3,
+                    mainAxisExtent: 350,
                   ),
                   itemBuilder: (context, index) {
                     return _moviemodel(context, index);
@@ -98,7 +95,7 @@ Widget _moviemodel(BuildContext context, int index) {
               bottomRight: Radius.circular(12),
             ),
             child: Image.network(
-              movieList[index].imgUrl[0],
+              movieList[index].imgUrl,
               height: 120,
               fit: BoxFit.cover,
             ),
@@ -153,4 +150,3 @@ Widget _moviemodel(BuildContext context, int index) {
     ),
   );
 }
-
